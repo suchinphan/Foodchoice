@@ -4,7 +4,7 @@ import joblib
 import os
 
 # Path to your CSV file
-csv_file = "recommendations.csv"
+csv_file = "food_coded.csv"
 
 # Ensure the CSV file exists
 if not os.path.exists(csv_file):
